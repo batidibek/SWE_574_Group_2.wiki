@@ -30,6 +30,8 @@ An Annotation is a Web Resource. Typically, an Annotation has a single Body, whi
 
 ### Complete Example: Basic Annotation Model
 
+**Entirely Contrived Example Use Case:** Juliet wants to associate a comment that she wrote in English within the annotation or an external mp3 of the same content in German by someone else, plus a tag, with a range of characters from a particular element in an XML representation of a document as it was at a certain point in time, and for it to be displayed in a particular way.
+
 ```json
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
