@@ -18,10 +18,10 @@ Example Use Case: Alice has written a post that makes a comment about a particul
 
 ### Example: Basic Annotation Model
 
-`{
-  "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "http://example.org/anno1",
-  "type": "Annotation",
-  "body": "http://example.org/post1",
-  "target": "http://example.com/page1"
+`{  
+  "@context": "http://www.w3.org/ns/anno.jsonld",   
+  "id": "http://example.org/anno1",   
+  "type": "Annotation",    
+  "body": "http://example.org/post1",    
+  "target": "http://example.com/page1"   
 }`
