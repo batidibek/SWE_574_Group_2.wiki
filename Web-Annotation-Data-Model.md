@@ -16,3 +16,12 @@ Example Use Case: Alice has written a post that makes a comment about a particul
 | body | Relationship |The relationship between an Annotation and its Body. There should be 1 or more body relationships associated with an Annotation but there may be 0.|
 | target | Relationship |The relationship between an Annotation and its Target. There must be 1 or more target relationships associated with an Annotation.|
 
+### Example: Basic Annotation Model
+
+`{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno1",
+  "type": "Annotation",
+  "body": "http://example.org/post1",
+  "target": "http://example.com/page1"
+}`
