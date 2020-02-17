@@ -1,4 +1,4 @@
-# Description
+### Description
 
 An Annotation is a Web Resource. Typically, an Annotation has a single Body, which is a comment or other descriptive resource, and a single Target that the Body is somehow "about". The Annotation likely also has additional descriptive properties.  
 
