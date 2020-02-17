@@ -3,7 +3,7 @@ WikiData is used to store structured data that is used on Wikimedia sites and ap
 
 ### Query use cases
 
-For example, France has a unique identifier - Q142. Whenever Q142 is quoted, it will stand for France, hence the object will be the same in all languages. The capital of France is Paris and that is indicated by a property P36 (capital) of item Q3624078 (sovereign state). This property identifier will also be true for any other country and will display the corresponding capital city. In the example below, we will choose "sovereign state" as our item and get the capitals (can be accessed at https://w.wiki/HMg):
+To provide a simple use case, let us consider France, whcich has a unique identifier - Q142. Whenever Q142 is quoted, it will stand for France, hence the object will be the same in all languages. The capital of France is Paris and that is indicated by a property P36 (capital) of item Q3624078 (sovereign state). This property identifier will also be true for any other country and will display the corresponding capital city. In the example below, we will choose "sovereign state" as our item and get the capitals (can be accessed at https://w.wiki/HMg):
 
 ```SQL
 SELECT ?country ?countryLabel ?capital ?capitalLabel
@@ -15,6 +15,9 @@ WHERE
 }
 order by asc(str(?countryLabel))
 ```
+This query returns a table with four columns and sorted alphabetically. The WikiData query tool can be used further to display graphs and charts and various other visual data representation methods.
+
+In the next case, we will fetch recorded earthquakes that happened in turkey (https://w.wiki/HMo):
 
 ```SQL
 SELECT ?quakeLabel ?coordinates ?date ?magnitude
@@ -30,3 +33,4 @@ Where
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en" . }
 }
 ```
+We have now obtained the earthquake labels, coordinates, date and an optional magnitude if applicable. Using the WikiData tools we can pinpoint these events on the map or create a timeline.
