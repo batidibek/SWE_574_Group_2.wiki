@@ -18,7 +18,7 @@ Example Use Case: Alice has written a post that makes a comment about a particul
 
 ### Example: Basic Annotation Model
 
-```
+```json
 {  
   "@context": "http://www.w3.org/ns/anno.jsonld",   
   "id": "http://example.org/anno1",   
