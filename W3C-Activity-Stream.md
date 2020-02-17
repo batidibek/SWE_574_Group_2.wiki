@@ -1,6 +1,14 @@
 **Activity Streams** is a data format for encoding and transferring activity/event metadata.
 The current (2.0+) version of the spec is JSON-based.
 
+In the most basic sense, an "Activity" is a semantic description of an action. It is the goal of this specification to provide a JSON-based syntax that is sufficient to express metadata about activities in a rich, human-friendly but machine-processable and extensible manner. This can include constructing natural-language descriptions or visual representations about the activity, associating actionable information with various types of objects, communicating or recording activity logs, or delegation of potential actions to other applications. 
+
+An Activity Streams Document is a JSON document whose root value is an Activity Streams Object of any type, including a Collection, and whose MIME media type is " application/activity+json". 
+
+Activity Streams 2.0 documents must be serialized using the UTF-8 character encoding. 
+
+Implementations producing Activity Streams 2.0 documents should include a @context property with a value that includes a reference to the normative Activity Streams 2.0 JSON-LD @context definition 
+
 ## Attributes Used
 
 **Core**
