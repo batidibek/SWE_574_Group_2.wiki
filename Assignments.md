@@ -1,0 +1,5 @@
+This document has been created for Assignments/Homeworks done throughout the semester.   
+    
+Refer to the following assignments we already completed:    
+     
+[HW #1 - 17.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%231---17.02.2020)  
