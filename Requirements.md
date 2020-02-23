@@ -83,7 +83,7 @@
 
 **N2.** Users shall receive notifications about new comments in their posts.
 
-*N3.** Users shall receive notifications whenever they are mentioned in any post across the system.
+**N3.** Users shall receive notifications whenever they are mentioned in any post across the system.
 
 #### Add tips, hints
 
