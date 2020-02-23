@@ -1,4 +1,4 @@
-# 15.02.2020
+# 15.02.2020 - Project Repository Setup
 
 # Agenda
 Here is the agenda for the 15.02.2020 Project Repository Setup Meeting, that will take place as a 60 minute teleconference. 
