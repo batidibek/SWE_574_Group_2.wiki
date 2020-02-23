@@ -10,7 +10,8 @@
 * [Project Design](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design)  
 
 * [Assignments](https://github.com/batidibek/SWE_574_Group_2/wiki/Assignments)
-  * [HW #1](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%231---17.02.2020) 
+  * [HW #1](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%231---17.02.2020)
+  * [HW #2]([HW #2 - 24.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%232-24.02.2020)) 
     
 * [Researches](https://github.com/batidibek/SWE_574_Group_2/wiki/Researches)  
   * [W3C Activity Stream](https://github.com/batidibek/SWE_574_Group_2/wiki/W3C-Activity-Stream)  
