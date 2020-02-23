@@ -8,5 +8,5 @@
 * [Project Design](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design)  
 
 * [Assignments](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design)
-  * [HW #1 - 17.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%231---17.02.2020) 
+  * [HW#1 - 17.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%231---17.02.2020) 
  
