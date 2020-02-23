@@ -63,9 +63,11 @@
 
 #### Inappropriate Post Flagging
 
-**PF1.**
+**PF1.** Users shall be able to flag a post for being inappropriate.
 
-**PF2.**
+**PF2.** Users shall be able to specify a reason for flagging a post.
+
+**PF3.** A post shall be reviewed by moderators or removed automatically if a certain number of users flag it.
 
 #### Subscription
 
