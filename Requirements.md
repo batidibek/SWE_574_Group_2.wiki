@@ -22,43 +22,43 @@
 
 #### Data Types
 
-**DT1. Each community shall have a primitive data type.
+**DT1.** Each community shall have a primitive data type.
 
-**DT2. Users shall edit data types.
+**DT2.** Users shall edit data types.
 
-**DT3. Users shall add new data types to community.
+**DT3.** Users shall add new data types to community.
 
-**DT4. Each posts of a community shall inherit name, description and semantic tag from data types.
+**DT4.** Each posts of a community shall inherit name, description and semantic tag from data types.
 
-**DT5. Community builder shall define the community specific data types of posts.
+**DT5.** Community builder shall define the community specific data types of posts.
 
 #### Posts
 
-**P1. Each posts of a community shall inherit name, description and semantic tag from data types.
+**P1.** Each posts of a community shall inherit name, description and semantic tag from data types.
 
-**P2. A user shall create a post for a community if and only if the user has been accepted in that community.
+**P2.** A user shall create a post for a community if and only if the user has been accepted in that community.
 
-**P3. Community builders shall edit the community post.
+**P3.** Community builders shall edit the community post.
 
-**P4. Community builders and users shall report the community posts.
+**P4.** Community builders and users shall report the community posts.
 
-**P5. Community builders and users shall report comments on a post.
+**P5.** Community builders and users shall report comments on a post.
 
 #### Semantic Tags and Search
 
-**ST1. Communities shall be found by help of semantic tags.
+**ST1.** Communities shall be found by help of semantic tags.
 
-**ST2. Each community shall have a name, description and related semantic tags.
+**ST2.** Each community shall have a name, description and related semantic tags.
 
-**ST3. Each posts of a community shall inherit name, description and semantic tag from data types.
+**ST3.** Each posts of a community shall inherit name, description and semantic tag from data types.
 
-**ST4. Community owners shall decide their own user-specific semantic tags.
+**ST4.** Community owners shall decide their own user-specific semantic tags.
 
-**ST5. Users shall navigate to related wiki pages of communities semantic tags.
+**ST5.** Users shall navigate to related wiki pages of communities semantic tags.
 
 #### Comments
 
-**C1. Users shall be able to write comments on posts.
+**C1.** Users shall be able to write comments on posts.
 
 
 #### Inappropriate Post Flagging
