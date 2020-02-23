@@ -28,9 +28,7 @@
 
 **DT3.** Users shall add new data types to community.
 
-**DT4.** Each posts of a community shall inherit name, description and semantic tag from data types.
-
-**DT5.** Community builder shall define the community specific data types of posts.
+**DT4.** User shall be able to define the community specific data types of posts.
 
 #### Posts
 
@@ -40,9 +38,7 @@
 
 **P3.** Community builders shall edit the community post.
 
-**P4.** Community builders and users shall report the community posts.
-
-**P5.** Community builders and users shall report comments on a post.
+**P4.** Users shall be able to write comments on posts.
 
 #### Semantic Tags and Search
 
@@ -59,6 +55,10 @@
 #### Comments
 
 **C1.** Users shall be able to write comments on posts.
+
+**C2.** Users shall be able to view who wrote comments with name and picture.
+
+**C3.** System shall be able to detect inappropriate comments.
 
 
 #### Inappropriate Post Flagging
