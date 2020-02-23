@@ -86,7 +86,7 @@ These requirements describe how the system works and the quality of the applicat
 
 **NFR1.** _(Usability)_ The application needs to be user-friendly.
 
-**NFR2.** _(Security)_ Password requirements - length, special characters, expiry, recycling policies 
+**NFR2.** _(Security)_ Password requirements - length should be 8 charachter and should be include special characters.
 
 **NFR3.** _(Security)_ Inactivity timeouts - durations, actions, traceability
 
