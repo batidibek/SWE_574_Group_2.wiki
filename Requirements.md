@@ -79,9 +79,11 @@
 
 #### Notification
 
-**N1.**
+**N1.** Users shall receive notifications about new posts from the communities they are subscribed to.
 
-**N2.**
+**N2.** Users shall receive notifications about new comments in their posts.
+
+*N3.** Users shall receive notifications whenever they are mentioned in any post across the system.
 
 #### Add tips, hints
 
