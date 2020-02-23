@@ -104,5 +104,5 @@ These requirements describe how the system works and the quality of the applicat
 
 **NFR9.** _(Documentation)_ System documentation
 
-**NFR10.** _(Documentation)_ Work effort documentation
+**NFR10.** _(Documentation)_ Process of development, meetings, work effort, and the design documents should be documented via GitHub Wiki pages.
 
