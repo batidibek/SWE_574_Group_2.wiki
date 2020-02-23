@@ -15,10 +15,9 @@ Here is the agenda for the 20.02.2020 Requirements Elicitation Meeting:
   *  Summary Reports of posts
   *  Flag inappropriate posts
   *  Allow users to create audio versions of posts
-[Related Issue](https://github.com/batidibek/SWE_574_Group_2/issues/6#issue-569530366)
 * Adil will edit GitHub repository based on instructor's feedbacks by 22.02.2020.
 * Burcu will create issues for [Assignment #2](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%232-24.02.2020) by 22.02.2020.
-* Mina will create a meeting report for this meeting by 24.02.2020
+* Mina will create a meeting report for this meeting by 24.02.2020 ([Related Issue](https://github.com/batidibek/SWE_574_Group_2/issues/7#issue-569534558))
 
 # Attendees
 * Adil Aghayev
