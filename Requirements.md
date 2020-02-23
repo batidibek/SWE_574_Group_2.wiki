@@ -71,9 +71,11 @@
 
 #### Subscription
 
-**S1.**
+**S1.** Users shall be able to subscribe to many communities to receive updates about them.
 
-**S2.**
+**S2.** The number of subscribers shall be tracked and displayed for communities.
+
+**S3.** Users shall receive community recommendations based on the communities subscribed to.
 
 #### Notification
 
