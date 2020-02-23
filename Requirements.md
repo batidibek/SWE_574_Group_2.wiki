@@ -90,7 +90,7 @@ These requirements describe how the system works and the quality of the applicat
 
 **NFR2.** _(Security)_ Password requirements - length should be 8 charachter and should be include special characters.
 
-**NFR3.** _(Security)_ Inactivity timeouts - durations, actions, traceability
+**NFR3.** _(Security)_ Inactivity timeouts - The system should be logout the user if there is no activity for an hour.
 
 **NFR4.** _(Audit)_ Audited database fields - which data fields require audit info
 
