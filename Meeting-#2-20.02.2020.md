@@ -27,3 +27,8 @@ Here is the agenda for the 20.02.2020 Requirements Elicitation Meeting:
 
 # Discussion
 
+* Which development environment, tools and technologies that we will use for the project development has been discussed  and we decided by majority of votes the followings:
+   * [Django Framework](https://www.djangoproject.com/)
+   * Web Backend Development with [Python ](https://www.python.org/) 
+   * Web Frontend Development with [JavaScript](https://www.javascript.com/) and HTML5
+   * [PostgreSQL](https://www.postgresql.org/) Open Source Relational Database
