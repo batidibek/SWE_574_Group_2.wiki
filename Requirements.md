@@ -97,7 +97,16 @@
  
 **SS5.** Date fields should be filtered with “equals”, “not equal”, “older than” and “newer than” conditions.      
 
-#### Add tips, hints
+#### Add Information to Posts
+
+**AITP1.** Users shall add information for tips, hints, people and organizations annotating any part/field of a post.  
+  
+**AITP2.** A user shall add information to a post if he/she subscribes the related community.  
+
+**AITP3.** Users shall add information in text, image, video and audio formats.  
+
+**AITP4.** Users also shall be able to flag added information as inappropriate like they do on posts.  
+
 
 ### Nonfunctional Requirements
 These requirements describe how the system works and the quality of the application rather than the functionalities.
