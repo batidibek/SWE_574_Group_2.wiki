@@ -2,21 +2,21 @@
 
 #### Register/Login/Logout 
 
-**RLL1.** Users should be registered to the system, to login to the system. 
+**RLL1.** Users shall be registered to the system, to login to the system. 
 
-**RLL2.** Users should be connected to the Internet. 
+**RLL2.** Users shall be connected to the Internet. 
 
 **RLL3.** At registration, the system asks the user for the name, username, and password. It will check if the username has been taken and will close if the username is not taken and will go back to the main login menu.  
 
-**RLL4.** The system should warn the user in case of a wrong username or password. 
+**RLL4.** The system shall warn the user in case of a wrong username or password. 
 
-**RLL5.** The system should warn the user if no user for the given username has been found. 
+**RLL5.** The system shall warn the user if no user for the given username has been found. 
 
-**RLL6.** The system should warn the user if the given username has already taken. 
+**RLL6.** The system shall warn the user if the given username has already taken. 
 
-**RLL7.** The system should warn the user if the password does not match with the given username. 
+**RLL7.** The system shall warn the user if the password does not match with the given username. 
 
-**RLL8.** To be able to Logout the user should be already logged into the system. 
+**RLL8.** To be able to Logout the user shall be already logged into the system. 
 
 **RLL9.** The logout function will close the application. 
 
@@ -60,7 +60,6 @@
 
 **C3.** System shall be able to detect inappropriate comments.
 
-
 #### Inappropriate Post Flagging
 
 **PF1.** Users shall be able to flag a post for being inappropriate.
@@ -91,11 +90,11 @@
 
 **SS2.** A user shall make a search filtering through both one field or multiple fields.  
 
-**SS3.** Number fields should be filtered with “equals”, “not equal”, “greater than” and “less than” conditions.  
+**SS3.** Number fields shall be filtered with “equals”, “not equal”, “greater than” and “less than” conditions.  
 
-**SS4.** Text fields should be filtered with “equals”, “not equal”, “contains” and “not contain” conditions.  
+**SS4.** Text fields shall be filtered with “equals”, “not equal”, “contains” and “not contain” conditions.  
  
-**SS5.** Date fields should be filtered with “equals”, “not equal”, “older than” and “newer than” conditions.      
+**SS5.** Date fields shall be filtered with “equals”, “not equal”, “older than” and “newer than” conditions.      
 
 #### Add Information to Posts
 
@@ -107,15 +106,13 @@
 
 **AITP4.** Users also shall be able to flag added information as inappropriate like they do on posts.  
 
-
 ### Nonfunctional Requirements
-These requirements describe how the system works and the quality of the application rather than the functionalities.
 
 **NFR1.** _(Usability)_ The application needs to be user-friendly.
 
-**NFR2.** _(Security)_ Password requirements - length should be 8 charachter and should be include special characters.
+**NFR2.** _(Security)_ Password requirements - length shall be 8 charachter and should be include special characters.
 
-**NFR3.** _(Security)_ Inactivity timeouts - The system should be logout the user if there is no activity for an hour.
+**NFR3.** _(Security)_ Inactivity timeouts - The system shall be logout the user if there is no activity for an hour.
 
 **NFR4.** _(Audit)_ Audited database fields - which data fields require audit info
 
