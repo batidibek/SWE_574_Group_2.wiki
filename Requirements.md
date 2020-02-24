@@ -40,7 +40,7 @@
 
 **P4.** Users shall be able to write comments on posts.
 
-#### Semantic Tags and Search
+#### Semantic Tags
 
 **ST1.** Communities shall be found by help of semantic tags.
 
@@ -84,6 +84,18 @@
 **N2.** Users shall receive notifications about new comments in their posts.
 
 **N3.** Users shall receive notifications whenever they are mentioned in any post across the system.
+
+#### Semantic Search
+
+**SS1.** Every user shall make semantic search on the posts for a specific data type.  
+
+**SS2.** A user shall make a search filtering through both one field or multiple fields.  
+
+**SS3.** Number fields should be filtered with “equals”, “not equal”, “greater than” and “less than” conditions.  
+
+**SS4.** Text fields should be filtered with “equals”, “not equal”, “contains” and “not contain” conditions.  
+ 
+**SS5.** Date fields should be filtered with “equals”, “not equal”, “older than” and “newer than” conditions.      
 
 #### Add tips, hints
 
