@@ -1,4 +1,4 @@
-### Functional Requirements
+### Functional Requirements 
 
 #### Register/Login/Logout 
 
@@ -60,7 +60,7 @@
 
 **C3.** System shall be able to detect inappropriate comments.
 
-#### Inappropriate Post Flagging
+#### Inappropriate Post Flagging [Issue #8](https://github.com/batidibek/SWE_574_Group_2/issues/8)
 
 **PF1.** Users shall be able to flag a post for being inappropriate.
 
