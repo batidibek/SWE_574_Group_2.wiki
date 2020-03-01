@@ -1,6 +1,6 @@
 * [Meetings](https://github.com/batidibek/SWE_574_Group_2/wiki/Meetings)
-  * [Meeting #1 - 15.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%231-15.02.2020) 
-  * [Meeting #2 - 20.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%232-20.02.2020) 
+  * [Meeting #1 15.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%231-15.02.2020) 
+  * [Meeting #2 20.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%232-20.02.2020) 
   * [Meeting #3 24.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%233-24.02.2020)
   * [Meeting #4 01.03.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%234-01.03.2020)
           
