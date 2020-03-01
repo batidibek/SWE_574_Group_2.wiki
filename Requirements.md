@@ -6,7 +6,7 @@
 
 **RLL2.** Users shall be connected to the Internet. 
 
-**RLL3.** At registration, the system asks the user for the name, username, and password. It will check if the username has been taken and will close if the username is not taken and will go back to the main login menu.  
+**RLL3.** At registration, the system asks the user for the email, username, and password. It will check if the username has been taken and will close if the username is not taken and will go back to the main login menu.  
 
 **RLL4.** The system shall warn the user in case of a wrong username or password. 
 
