@@ -6,7 +6,14 @@
   * [Data Types](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#data-types)
   * [Posts](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#posts)
   * [Semantic Tags](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#semantic-tags)
-
+  * [Comments](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#comments)
+  * [Inappropriate Post Flagging](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#inappropriate-post-flagging-issue-8)
+  * [Subscription](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#subscription)
+  * [Notification](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#notification)
+  * [Semantic Search](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#semantic-search)
+  * [Add Information to Posts](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#add-information-to-posts)
+  * [Admin Page](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#admin-page)
+* [Nonfunctional Requirements](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#nonfunctional-requirements)
 
 
 ### Functional Requirements 
