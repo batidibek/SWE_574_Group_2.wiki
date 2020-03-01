@@ -4,7 +4,7 @@
      
 ![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/Register.png)   
     
-* He then goes back to the homepage and makes a community search with the query “public transport”.
+* He then navigates to the "İstanbul" city page and makes a community search with the query “public transport”.
     
 ![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/SearchCommunity.png)     
      
