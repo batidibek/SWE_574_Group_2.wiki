@@ -40,6 +40,8 @@
 
 **DT4.** User shall be able to define the community specific data types of posts.
 
+**DT5.** Complaint data type shall have a status option to define the post as fixed, open or in progress.
+
 #### Posts
 
 **P1.** Each posts of a community shall inherit name, description and semantic tag from data types.
@@ -132,7 +134,7 @@
 
 #### Admin Page
 
-**AP1.** Admin shall be able to view a summary report which include trends on the system such as most popular communities, most favorite posts and most inappropriate posts.
+**AP1.** Admin shall be able to view a summary report which includes trends on the system such as most popular communities, most favorite posts and most inappropriate posts.
 
 ### Nonfunctional Requirements
 
