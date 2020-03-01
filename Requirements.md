@@ -53,7 +53,7 @@
 
 **P1.** Each posts of a community shall inherit name, description and semantic tag from data types.
 
-**P2.** A user shall create a post for a community if and only if the user has been accepted in that community.
+**P2.** A user shall create a post for a community if and only if the user joined that community.
 
 **P3.** Community builders shall edit the community post.
 
@@ -84,6 +84,8 @@
 **C3.** System shall be able to detect inappropriate comments.
 
 **C4.** User shall be able to add comment to a post as a video or audio.
+
+**C5.** User should join the community before commenting a post in it.
 
 #### Inappropriate Post Flagging [Issue #8](https://github.com/batidibek/SWE_574_Group_2/issues/8)
 
