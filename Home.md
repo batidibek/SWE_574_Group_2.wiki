@@ -21,7 +21,9 @@ This wiki is the main source of documentation for **developers** working with (o
 * [Meetings](https://github.com/batidibek/SWE_574_Group_2/wiki/Meetings)
   * [Meeting #1 - 15.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%231-15.02.2020) 
   * [Meeting #2 - 20.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%232-20.02.2020) 
-          
+  * [Meeting #3 24.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%233-24.02.2020)
+  * [Meeting #4 01.03.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%234-01.03.2020)      
+   
 * [Requirements](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements)   
       
 * [Mock Ups](https://github.com/batidibek/SWE_574_Group_2/wiki/Mock-Ups)  
