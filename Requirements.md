@@ -20,6 +20,16 @@
 
 **RLL9.** The logout function will close the application. 
 
+#### Community
+
+**CMN1.** Each community shall have a geolocation information.
+
+**CMN2.** Each community shall have semantic tag(s).
+
+**CMN3.** Each community shall have a title and description.
+
+**CMN4.** User shall be able to view communities on map based on their geolocations and navigate to them.
+
 #### Data Types
 
 **DT1.** Each community shall have a primitive data type.
