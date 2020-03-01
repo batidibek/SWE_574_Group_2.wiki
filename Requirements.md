@@ -130,6 +130,10 @@
 
 **AITP5.** A user shall be able to fix a complaint post even if that user is not owner of that community.
 
+#### Admin Page
+
+**AP1.** Admin shall be able to view a summary report which include trends on the system such as most popular communities, most favorite posts and most inappropriate posts.
+
 ### Nonfunctional Requirements
 
 **NFR1.** _(Usability)_ The application needs to be user-friendly.
