@@ -40,6 +40,10 @@
 
 **P4.** Users shall be able to write comments on posts.
 
+**P5.** Users shall be able to report inappropriate posts.
+
+**P6.** Each post shall have a complaint post type to provide users with creating complaints under that community.
+
 #### Semantic Tags
 
 **ST1.** Communities shall be found by help of semantic tags.
@@ -60,6 +64,8 @@
 
 **C3.** System shall be able to detect inappropriate comments.
 
+**C4.** User shall be able to add comment to a post as a video or audio.
+
 #### Inappropriate Post Flagging [Issue #8](https://github.com/batidibek/SWE_574_Group_2/issues/8)
 
 **PF1.** Users shall be able to flag a post for being inappropriate.
@@ -76,6 +82,8 @@
 
 **S3.** Users shall receive community recommendations based on the communities subscribed to.
 
+**S4.** Users shall be able to follow other community users.
+
 #### Notification
 
 **N1.** Users shall receive notifications about new posts from the communities and users they are subscribed to.
@@ -83,6 +91,10 @@
 **N2.** Users shall receive notifications about new comments in their posts.
 
 **N3.** Users shall receive notifications whenever they are mentioned in any post across the system.
+
+**N4.** Users shall be able to get notifications whenever they are logged in.
+
+**N5.** Community owners shall be notified when their posts are flagged as an inappropriate post.
 
 #### Semantic Search
 
@@ -105,6 +117,8 @@
 **AITP3.** Users shall add information in text, image, video and audio formats.  
 
 **AITP4.** Users also shall be able to flag added information as inappropriate like they do on posts.  
+
+**AITP5.** A user shall be able to fix a complaint post even if that user is not owner of that community.
 
 ### Nonfunctional Requirements
 
