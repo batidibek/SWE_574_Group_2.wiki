@@ -1,8 +1,12 @@
 ## Table Of Context
 
-*[Functional Requirements](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#functional-requirements)
-**[Register/Login/Logout](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#registerloginlogout)
-**[Community](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#community)
+* [Functional Requirements](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#functional-requirements)
+  * [Register/Login/Logout](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#registerloginlogout)
+  * [Community](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#community)
+  * [Data Types](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#data-types)
+  * [Posts](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#posts)
+  * [Semantic Tags](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements#semantic-tags)
+
 
 
 ### Functional Requirements 
