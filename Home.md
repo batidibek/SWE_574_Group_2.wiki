@@ -33,6 +33,7 @@ This wiki is the main source of documentation for **developers** working with (o
 * [Assignments](https://github.com/batidibek/SWE_574_Group_2/wiki/Assignments)
   * [HW #1](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%231---17.02.2020)
   * [HW #2](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%232-24.02.2020)
+  * [HW #3](https://github.com/batidibek/SWE_574_Group_2/wiki/HW-%233-02.03.2020)
     
 * [Researches](https://github.com/batidibek/SWE_574_Group_2/wiki/Researches)  
   * [W3C Activity Stream](https://github.com/batidibek/SWE_574_Group_2/wiki/W3C-Activity-Stream)  
