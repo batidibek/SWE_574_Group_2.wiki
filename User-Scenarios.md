@@ -12,6 +12,7 @@
 * Commuting with subway
 * middle-high income level
 
+
 **1.**	**Preconditions:**    
 **1.1.**	Used did not register the website before.   
 **1.2.**	User is not logged in. 
