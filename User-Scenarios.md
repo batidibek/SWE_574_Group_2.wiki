@@ -4,7 +4,7 @@
 
 **Name:** Josh Fox  
 **Age:** 32  
-**Occupation:** Product Manager
+**Occupation:** Product Manager   
 **Resident:** Etiler - İstanbul
 * Male
 * Single
