@@ -1,6 +1,6 @@
 ### Scenario 1:
 
-**User Persona:** 
+**User Persona** 
 
 **Name:** Josh Fox  
 **Age:** 32  
@@ -24,13 +24,33 @@
 **2.4.**	Then he searches posts among the data type named “Metro Line” making a query which “stations” contains “Taksim”.
 
 
+### Scenario 2:
+
+**User Persona** 
+
+**Name:** Josh Fox  
+**Age:** 28  
+**Occupation:** Business Analyst   
+**Resident:** Beşiktaş - İstanbul
+* Male
+* Single
+
+**1.**	**Preconditions:**    
+**1.1.**	User should already be logged in to the system.
+  
+**2.**	**Actions:**  
+**2.1.**	Sean Anderson enters to the website and enters her credentials to login.   
+**2.2.**	He greeted by the homepage.   
+**2.3.**	Sean presses the "Create Community" button and fill the form to create a community about "Museums in New York". 
+**2.4.**	Then he creates new data type from the community homepage that he created.
+
 ### Scenario 3:
 
-**User Persona:** 
+**User Persona** 
 
 **Name:** John Doe  
-**Age:** 21  
-**Occupation:** Student   
+**Age:** 21   
+**Occupation:** Student    
 **Resident:** Levent - İstanbul
 * Male
 * Single
