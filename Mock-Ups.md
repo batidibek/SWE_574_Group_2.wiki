@@ -24,7 +24,7 @@
 
 * Sean presses the "Create Community" button and fill the form to create a community about a city.
 
-![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/CreateCommunity.png)     
+![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/CreateCommunity.png)   
 
 * Sean creates new datatype from the community homepage that he created.
 
