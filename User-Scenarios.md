@@ -41,7 +41,7 @@
 **2.**	**Actions:**  
 **2.1.**	Sean Anderson enters to the website and enters her credentials to login.   
 **2.2.**	He greeted by the homepage.   
-**2.3.**	Sean presses the "Create Community" button and fill the form to create a community about "Museums in New York". 
+**2.3.**	Sean presses the "Create Community" button and fill the form to create a community about "Museums in New York".   
 **2.4.**	Then he creates new data type from the community homepage that he created.
 
 ### Scenario 3:
