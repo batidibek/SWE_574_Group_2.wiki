@@ -29,7 +29,7 @@
 **User Persona:** 
 
 **Name:** John Doe  
-**Age:** 21 
+**Age:** 21  
 **Occupation:** Student   
 **Resident:** Levent - İstanbul
 * Male
