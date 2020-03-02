@@ -18,10 +18,19 @@
 
 ### Scenario 2:
 
-* Sean Anderson enters to the website and enters her credentials to login.
 * Sean greeted by the homepage.
+
+![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/Homepage.png)     
+
 * Sean presses the "Create Community" button and fill the form to create a community about a city.
+
+![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/CreateCommunity.png)     
+
 * Sean creates new datatype from the community homepage that he created.
+
+![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/CreateDatatype.png)    
+
+![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/CreatePost.png)      
      
 ### Scenario 3:
 
