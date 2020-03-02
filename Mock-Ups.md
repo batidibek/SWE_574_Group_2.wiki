@@ -15,6 +15,13 @@
 * Then he searches posts among the data type named “Metro Line” making a query which “stations” contains “Taksim”.
         
 ![](https://github.com/batidibek/SWE_574_Group_2/blob/master/images/Mockups/AdvancedSearch.png)   
+
+### Scenario 2:
+
+* Sean Anderson enters to the website and enters her credentials to login.
+* Sean greeted by the homepage.
+* Sean presses the "Create Community" button and fill the form to create a community about a city.
+* Sean creates new datatype from the community homepage that he created.
      
 ### Scenario 3:
 
