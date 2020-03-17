@@ -1,12 +1,12 @@
 # Table of Contents
 
-* [Class Diagrams](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/_edit#class-diagrams)
+* [Class Diagrams](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/#class-diagrams)
    
-* [Sequence Diagrams](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/_edit#sequence-diagrams) 
-  * [Post Editing](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/_edit#post-editing)
-  * [Create Community](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/_edit#create-community)
+* [Sequence Diagrams](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/#sequence-diagrams) 
+  * [Post Editing](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/#post-editing)
+  * [Create Community](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/#create-community)
       
-* [Use-Case Diagrams](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/_edit#use-case-diagrams)  
+* [Use-Case Diagrams](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/#use-case-diagrams)  
 
 # Class Diagrams
 
