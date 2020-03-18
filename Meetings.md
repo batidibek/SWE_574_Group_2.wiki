@@ -7,6 +7,12 @@ Refer to the following link to create new meeting report:
 
 Refer to the following meetings we already performed:
 
+[Meeting #5 - 14.03.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%235-14.03.2020)
+
+[Meeting #4 - 01.03.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%234-01.03.2020)
+
+[Meeting #3 - 24.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%233-24.02.2020)
+
 [Meeting #2 - 22.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%232-20.02.2020)
 
 [Meeting #1 - 15.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%231-15.02.2020)  
