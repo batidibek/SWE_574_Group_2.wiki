@@ -4,6 +4,7 @@
   * [Meeting #3 24.02.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%233-24.02.2020)
   * [Meeting #4 01.03.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%234-01.03.2020)
   * [Meeting #5 14.03.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%235-14.03.2020)
+  * [Meeting #6 15.03.2020](https://github.com/batidibek/SWE_574_Group_2/wiki/Meeting-%236-15.03.2020)
           
 * [Requirements](https://github.com/batidibek/SWE_574_Group_2/wiki/Requirements)  
 
