@@ -1,0 +1,1 @@
+![](https://github.com/batidibek/SWE_574_Group_2/blob/development/images/annotation_architecture.png)   
