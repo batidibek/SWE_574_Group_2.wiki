@@ -11,4 +11,6 @@
 * [Assignments](https://github.com/batidibek/SWE_574_Group_2/wiki/Assignments)
 
 * [Researches](https://github.com/batidibek/SWE_574_Group_2/wiki/Researches)  
+
+* [Web Annotation Service Architecture](https://github.com/batidibek/SWE_574_Group_2/wiki/Researches)  
  
