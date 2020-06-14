@@ -1,0 +1,57 @@
+# Overview
+
+In out project, we decided to manage our project plan using SAP **PS**(Project System) module. Project System is one of the key modules of SAP to perform project and portfolio management. It helps you to manage the project life cycle starting from structuring to planning, execution, until the project completion. 
+
+In Project System, Work Breakdown structure(**WBS**) and network diagram can be used to structure the project either in hierarchical order or in using network techniques. You can define key milestones and documents that allow you to monitor the progress of project and helps you to define key interest of individuals.
+
+Project Structure can be defined either manually or based on templates. You can also create the Project structures using sales documents automatically.
+
+## Project Structure Hierarchy - List View
+
+In following image, we have created WBS elements which are represented by yellow triangle icons which means that they are used for infrastructure for your project as tasks.
+
+![image](https://user-images.githubusercontent.com/55703285/84604776-0da36080-aea1-11ea-80a3-f62c27bea0b0.png)
+
+
+## Project Structure Hierarchy - Graphic View
+
+In the following diagram, you can see our project structure that is created hierarchically using Work Breakdown structure.
+
+![Capture1](https://user-images.githubusercontent.com/55703285/84604477-f499b000-ae9e-11ea-8fc5-ffe6d77b70cd.PNG)
+
+## Activities and Milestones
+
+### Icons with Meanings and Other Namings
+
+* Yellow rectangle icons represents **Network Activities**
+* Blue chains represents successors or predecessors for that activity. In Title column, if you see **->**, it means that you see one of the successor of this activity. Else you see **<-**, it means that this line shows one of the predecessor of this activity.
+* Grey diamonds represents milestones.
+* **Work center** represents team member. If you see **GROUP** as a work center, it means that all group member will be part of that activity.
+
+### SWE574.01 Project Repository Setup
+
+In the following diagram, it is estimated that, Project Repository Setup activity will take 5 days and all group member will be part of this activity. Also, Analysis/Software Requirements activity is the successor activity of Project Repository Setup activity. 
+
+![image](https://user-images.githubusercontent.com/55703285/84605145-b488fc00-aea3-11ea-96a5-8fd26ddc004b.png)
+
+### SWE574.02 Analysis/Software Requirements
+
+![image](https://user-images.githubusercontent.com/55703285/84605316-1138e680-aea5-11ea-88c2-e803f2c60098.png)
+
+### SWE574.03 Design
+
+![image](https://user-images.githubusercontent.com/55703285/84605404-93c1a600-aea5-11ea-8e0b-8e31452eb783.png)
+
+### SWE574.04 Development
+
+![image](https://user-images.githubusercontent.com/55703285/84605452-029eff00-aea6-11ea-96ac-5bc88ceaf2f3.png)
+
+In the above diagram, all network activities are collapsed since there are a lot of network activites under the Development WBS element. But, instead of the show all details, you can view the activites of activities and milestone of Activity Stream Developments WBS element.
+
+![image](https://user-images.githubusercontent.com/55703285/84605515-8f49bd00-aea6-11ea-8f86-8913f464de6e.png) 
+
+
+
+
+
+
