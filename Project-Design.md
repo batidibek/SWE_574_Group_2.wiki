@@ -8,6 +8,8 @@
       
 * [Use-Case Diagrams](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Design/#use-case-diagrams)  
 
+* [Project Plan](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan)
+
 # Class Diagrams
 
 ![image](https://user-images.githubusercontent.com/55703285/76832217-f9b47800-6839-11ea-8d38-3783faf56dab.png)
