@@ -50,6 +50,36 @@ In the above diagram, all network activities are collapsed since there are a lot
 
 ![image](https://user-images.githubusercontent.com/55703285/84605515-8f49bd00-aea6-11ea-8f86-8913f464de6e.png) 
 
+### SWE574.05 General Unit Test
+
+![image](https://user-images.githubusercontent.com/55703285/84605552-d9cb3980-aea6-11ea-98ee-934ee0237d47.png)
+
+
+# Project Gantt Chart
+
+![image](https://user-images.githubusercontent.com/55703285/84605682-d08e9c80-aea7-11ea-90d9-3e4bc3b44155.png)
+
+
+![image](https://user-images.githubusercontent.com/55703285/84605808-efd9f980-aea8-11ea-9ddf-aba086666987.png)
+
+
+## Explanations
+
+### Milestone Representations on Chart
+
+![image](https://user-images.githubusercontent.com/55703285/84605900-c8376100-aea9-11ea-92ce-3060813ae542.png)
+
+### Activity Representations on Chart
+
+![image](https://user-images.githubusercontent.com/55703285/84605935-23695380-aeaa-11ea-82bb-de065688cc6a.png)
+
+### Free Buffer Times for Activity Representations on Chart
+
+
+![image](https://user-images.githubusercontent.com/55703285/84606051-fa958e00-aeaa-11ea-876f-ffbbf3460b92.png)
+
+
+
 
 
 
