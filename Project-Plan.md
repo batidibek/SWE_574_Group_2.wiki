@@ -6,7 +6,7 @@
    * [Activities and Milestones](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#activities-and-milestones)
 * [Project Gantt Chart](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#project-gantt-chart)
 * [Project Relationship Report](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#project-relationship-report)
-* [Milestone Report] (https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#milestone-report)
+* [Milestone Report](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#milestone-report)
 
 
 
