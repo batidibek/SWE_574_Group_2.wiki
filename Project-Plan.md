@@ -1,3 +1,16 @@
+# Table of Contents
+
+* [Overview](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#overview)
+   * [Project Structure Hierarchy - List View](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#project-structure-hierarchy---list-view)
+   * [Project Structure Hierarchy - Graphic View](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#project-structure-hierarchy---graphic-view)
+   * [Activities and Milestones](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#activities-and-milestones)
+* [Project Gantt Chart](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#project-gantt-chart)
+* [Project Relationship Report](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#project-relationship-report)
+* [Milestone Report] 
+
+
+
+
 # Overview
 
 In out project, we decided to manage our project plan using SAP **PS**(Project System) module. Project System is one of the key modules of SAP to perform project and portfolio management. It helps you to manage the project life cycle starting from structuring to planning, execution, until the project completion. 
@@ -57,6 +70,8 @@ In the above diagram, all network activities are collapsed since there are a lot
 
 # Project Gantt Chart
 
+You can access detail images of gantt chart from [here](https://drive.google.com/drive/folders/1NpxNQUnzBd383oWGyxByWYe31EHHgNQG?usp=sharing) .
+
 ![image](https://user-images.githubusercontent.com/55703285/84605682-d08e9c80-aea7-11ea-90d9-3e4bc3b44155.png)
 
 
@@ -82,6 +97,9 @@ In the above diagram, all network activities are collapsed since there are a lot
 
 You can access all relationship between the activities from [here](https://drive.google.com/drive/folders/1NpxNQUnzBd383oWGyxByWYe31EHHgNQG?usp=sharing) .
 
+
+## Milestone Report
+You can access project milestone report from [here](https://drive.google.com/drive/folders/1NpxNQUnzBd383oWGyxByWYe31EHHgNQG?usp=sharing) .
 
 
 
