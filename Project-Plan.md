@@ -1,3 +1,6 @@
+**Important Note: **
+This project plan, does not include **Statistical Community Report** activity performed by **Burcu Ozkanat**.
+
 # Table of Contents
 
 * [Overview](https://github.com/batidibek/SWE_574_Group_2/wiki/Project-Plan#overview)
