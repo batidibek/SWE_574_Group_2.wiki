@@ -1,5 +1,5 @@
 **Important Note:**
-This project plan, does not include **Statistical Community Report** activity performed by **Burcu Ozkanat**.
+This project plan does not include **Statistical Community Report** activity performed by **Burcu Ozkanat**.
 
 # Table of Contents
 
